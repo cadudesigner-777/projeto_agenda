@@ -1,0 +1,224 @@
+/* Faz o body ocupar toda a altura da tela e permite empurrar o footer para baixo */
+body{
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+ 
+/* Área principal do conteúdo cresce para ocupar o espaço disponível */
+.conteudo{
+  flex: 1;
+}
+
+/* Estilo do rodapé */
+.fundo {
+  background-color: #6f42c1;
+  width: 100%;
+  color: aliceblue;
+  text-align: center;
+  padding: 12px 0;
+}
+
+/* Título principal da agenda */
+.agenda-contatos{
+  font-family: "Cambo", serif;
+  font-weight: 800;
+  font-style: normal;
+  margin-top: 10vh;
+  text-align: center;
+  color: rgb(128, 29, 241);
+  font-size: 5vh;
+  margin-bottom: 3vh;
+}
+
+/* Altura padrão dos inputs */
+.form-control{
+  height: 5vh;
+}
+
+/* Estilo dos grupos de formulário */
+.form-group{
+  font-family: "Outfit", sans-serif;
+  font-weight: 200;
+  color: aliceblue;
+  font-size: 2vh;
+}
+
+/* Fonte usada nas linhas da tabela */
+tr{
+  font-family: "Outfit", sans-serif;
+  font-weight: 200;
+}
+
+/* Container da página de edição */
+.container{
+  background: linear-gradient(to bottom,#9a4af6,#7513e5);
+  min-width: 90vh;
+  border-radius: 15px;
+  padding: 2vh;
+  margin-bottom: 18vh;
+}
+
+/* Container da página de criar contato */
+.container-criar{
+  background: linear-gradient(to bottom,#9a4af6,#7513e5);
+  width: 118vh;
+  border-radius: 15px;
+  padding: 2vh;
+  margin-bottom: 18vh;
+  margin-left: 45vh;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+/* Título principal das páginas */
+.titulo-principal{
+  font-family: "Cambo", serif;
+  font-weight: 800;
+  margin-top: -3vh;
+  text-align: center;
+  font-size: 6vh;
+}
+
+/* Estilo padrão dos botões pequenos */
+.btn-sm{
+  border: #7513e5;
+  background: linear-gradient(to bottom,#9a4af6,#7513e5);
+  margin-left: 50vh;
+}
+
+/* Estilo do título secundário */
+.titulo{
+  font-family: "Cambo", serif;
+  font-weight: 800;
+  margin-top: 10vh;
+  text-align: center;
+  font-size: 9vh;
+}
+
+/* Classe auxiliar de fundo roxo */
+.bg{
+  background-color: rgb(128, 29, 241);
+}
+
+/* Navbar com gradiente roxo */
+.navbar{
+  background: linear-gradient(to bottom,#9a4af6,#7513e5);
+}
+
+/* Texto da navbar */
+#palavra-nav{
+  color: aliceblue;
+}
+
+/* Estilo geral dos títulos h2 */
+h2{
+  color: rgb(128, 29, 241);
+  margin-top: 10vh;
+  margin-bottom: 7vh;
+  margin-left: -2vh;
+  font-size: 7vh;
+}
+
+/* Logo da navbar */
+.logo-nav{
+  height: 9vh;
+}
+
+/* Área de visualização do contato */
+.show{
+  margin-top: 10vh;
+  margin-left: 37vh;
+  font-size: 3vh;
+}
+
+/* Nome principal do contato */
+.nome-principal{
+  margin-top: 2vh;
+  text-align: center;
+  font-size: 6vh;
+  color: #7513e5;
+}
+
+/* Ícone decorativo ou destaque */
+.perso{
+  position: sticky;
+  margin-top: 1vh;
+  color: #7513e5;
+  margin-left: 100vh;
+  font-size: 10vh;
+}
+
+/* Ajuste de margem para visualização */
+.ver-contato{
+  margin-left: 3vh;
+}
+
+/* Cor padrão dos links */
+a{
+  color: #7513e5;
+}
+
+/* Texto centralizado quando não há contatos */
+h3{
+  text-align: center;
+}
+
+/* Botão outline com cor personalizada */
+.btn-outline-primary{
+  border-color:#7513e5;
+}
+
+/* Botão de atualizar contato */
+.botao-atualizar{
+  margin-left: 75vh;
+}
+
+/* Container principal da tabela */
+.container-principal{
+  width: 120vh;
+  margin-left: 45vh;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  border-radius: 15px;
+}
+
+/* Cabeçalho da tabela */
+.barra-principal{
+  background: linear-gradient(to bottom,#9a4af6,#7513e5);
+}
+
+/* Estilo das colunas da tabela */
+th{
+  width: 15vh;
+  color: aliceblue;
+}
+
+/* Área dos ícones de ação (ver, editar, excluir) */
+.icon-atualizar{
+  margin-left: 50vh;
+}
+
+/* Mensagem de sucesso */
+.alert-success{
+  text-align: center;
+  margin-top: 6vh;
+  box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+  background-color: #ffffff;
+}
+
+/* Container do footer */
+.container-footer{
+  bottom: 0;
+  position: static;
+  background-color: #6f42c1;
+}
+
+/* Ajustes gerais dos botões */
+.btn{
+  margin-top: 5vh;
+  margin-left: 50vh;
+}
+
+
+.mensagem-contato{
+  margin-bottom: 57vh;
+}
